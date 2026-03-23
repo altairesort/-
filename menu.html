@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Altai Mountains Resort – Жазғы мәзір 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --card-bg: #ffffff;
+      --accent: #00695c;
+      --accent-soft: #e0f2f1;
+      --text: #222222;
+      --muted: #666666;
+      --border: #dddddd;
+      --price: #b22222;
+      --shadow: 0 8px 18px rgba(0,0,0,0.06);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top left, #fefaf5 0, #f3f0ea 40%, #ece7df 100%);
+      color: var(--text);
+    }
+    header {
+      padding: 24px 20px 8px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    header h2 {
+      margin: 8px 0 0;
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .wrapper {
+      max-width: 1100px;
+      margin: 0 auto 40px;
+      padding: 0 16px 24px;
+    }
+    .language-note {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 10px;
+    }
+    .section-card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 18px 18px 12px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(0,0,0,0.03);
+    }
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+    .section-subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .item {
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .item:last-child {
+      border-bottom: none;
+    }
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .item-name-kk {
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .item-name-ru {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .item-price {
+      white-space: nowrap;
+      font-weight: 600;
+      color: var(--price);
+      font-size: 14px;
+    }
+    .item-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .group-header {
+      margin-top: 4px;
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--accent);
+    }
+    .alert {
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+      padding: 10px 12px;
+      background: var(--accent-soft);
+      border-radius: 12px;
+    }
+    .company-block, .dark-kitchen-block {
+      margin-top: 26px;
+      padding: 18px 16px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #fef7ec, #f2ede6);
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+    .company-block h3,
+    .dark-kitchen-block h3 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .company-block h4,
+    .dark-kitchen-block h4 {
+      margin: 0 0 10px;
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 22px; }
+      header h2 { font-size: 16px; }
+      .section-card { padding: 16px 14px 10px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>ALTAI MOUNTAINS RESORT</h1>
+  <h2>Жазғы мәзір 2026 · Летнее меню 2026</h2>
+</header>
+
+<div class="wrapper">
+
+  <div class="language-note">
+    Қазақша / Русский. Цены в тенге.
+  </div>
+
+  <div class="cards">
+    <!-- Закуски -->
+    <section class="section-card">
+      <div class="section-title">Тағамдар · Закуски</div>
+      <div class="section-subtitle">Cold starters</div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Капрезе</div>
+            <div class="item-name-ru">Капрезе</div>
+          </div>
+          <div class="item-price">4 800 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Екі брускетта: көкөніс салсасы, ростбиф/креветка</div>
+            <div class="item-name-ru">Две брускетты: овощная сальса, ростбиф/креветки</div>
+          </div>
+          <div class="item-price">4 200 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Қызылшадан равиоли ірімшік пен шөптік қоспамен</div>
+            <div class="item-name-ru">Равиоли из свеклы с сыром и миксом трав</div>
+          </div>
+          <div class="item-price">3 800 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Сиыр етінен тартар</div>
+            <div class="item-name-ru">Тартар из говядины</div>
+          </div>
+          <div class="item-price">4 800 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Лосось/сиыр етінен карпаччо</div>
+            <div class="item-name-ru">Карпаччо из лосося/говядины</div>
+          </div>
+          <div class="item-price">6 000 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Балық тарелкасы: лосось, эсколар</div>
+            <div class="item-name-ru">Рыбная тарелка: лосось, эсколар</div>
+          </div>
+          <div class="item-price">11 900 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Қазақ деликатестерінің ассортиі</div>
+            <div class="item-name-ru">Ассорти казахских деликатесов</div>
+          </div>
+          <div class="item-price">9 650 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Көкөніс тағамдары</div>
+            <div class="item-name-ru">Овощная тарелка</div>
+          </div>
+          <div class="item-price">5 200 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Тұздалған және маринадталған көкөністер</div>
+            <div class="item-name-ru">Соленья, маринады</div>
+          </div>
+          <div class="item-price">4 400 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Ірімшік ассортиі</div>
+            <div class="item-name-ru">Ассорти сыров</div>
+          </div>
+          <div class="item-price">8 300 ₸</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Горячие закуски -->
+    <section class="section-card">
+      <div class="section-title">Ыстық тағамдар · Горячие закуски</div>
+      <div class="section-subtitle">Hot starters</div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Грильде авокадо пашот жұмыртқасымен</div>
+            <div class="item-name-ru">Авокадо гриль с яйцом пашот</div>
+          </div>
+          <div class="item-price">6 550 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Тәтті жүгері муссимен гриль теңіз өнімдері</div>
+            <div class="item-name-ru">Морепродукты гриль с кукурузным муссом</div>
+          </div>
+          <div class="item-price">6 290 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Шпинат пен лососьпен пісірілген камамбер</div>
+            <div class="item-name-ru">Запеченный камамбер со шпинатом и лососем</div>
+          </div>
+          <div class="item-price">7 300 ₸</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Салаты -->
+    <section class="section-card">
+      <div class="section-title">Салаттар · Салаты</div>
+      <div class="section-subtitle">Salads</div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Цезарь салаты (Айсберг)</div>
+            <div class="item-name-ru">Салат Айсберг, соус «Цезарь»</div>
+          </div>
+          <div class="item-price">5 100 ₸</div>
+        </div>
+        <div class="item-note">
+          Таңдау үшін: тауық / асшаян / аз тұздалған лосось (курица / креветки / семга слабой соли)
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Ростбифпен гриль салаты</div>
+            <div class="item-name-ru">Салат гриль с ростбифом</div>
+          </div>
+          <div class="item-price">4 900 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Күркетауық пен авокадомен жасыл салат</div>
+            <div class="item-name-ru">Зеленый салат с индейкой и авокадо</div>
+          </div>
+          <div class="item-price">4 200 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Кахети майы, Сван тұзы, помидор, қияр</div>
+            <div class="item-name-ru">Кахетинское масло, сванская соль, томаты, огурцы</div>
+          </div>
+          <div class="item-price">3 400 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Лососьмен севиче</div>
+            <div class="item-name-ru">Севиче с лососем</div>
+          </div>
+          <div class="item-price">4 300 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Креветкалармен рокет салаты</div>
+            <div class="item-name-ru">Рукола с креветками</div>
+          </div>
+          <div class="item-price">4 500 ₸</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Супы -->
+    <section class="section-card">
+      <div class="section-title">Сорпалар · Супы</div>
+      <div class="section-subtitle">Soups</div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Окрошка квас/кефир негізінде</div>
+            <div class="item-name-ru">Окрошка на квасе/кефире</div>
+          </div>
+          <div class="item-price">4 100 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Лосось крем-сорпасы</div>
+            <div class="item-name-ru">Крем-суп с лососем</div>
+          </div>
+          <div class="item-price">4 500 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Жасыл щи</div>
+            <div class="item-name-ru">Зеленые щи</div>
+          </div>
+          <div class="item-price">3 800 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Қазақ ұлттық қой етінен сорпа</div>
+            <div class="item-name-ru">Сорпа с бараниной</div>
+          </div>
+          <div class="item-price">4 200 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Птитим сорпасы</div>
+            <div class="item-name-ru">Суп с птитимом</div>
+          </div>
+          <div class="item-price">3 200 ₸</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Основные блюда: мясо -->
+    <section class="section-card">
+      <div class="section-title">Негізгі тағамдар · Основные блюда</div>
+      <div class="section-subtitle">Ет, құс еті · Мясо, птица</div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Жылқы етінен қазақша ет, сорпа қалауыңыз бойынша</div>
+            <div class="item-name-ru">Бешбармак из конины, бульон по желанию</div>
+          </div>
+          <div class="item-price">7 960 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Манго чатниімен су-вид тауық төс еті</div>
+            <div class="item-name-ru">Куриная грудка су-вид с манговым чатни</div>
+          </div>
+          <div class="item-price">5 500 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Сиыр еті медальондары бұршақ пен спаржамен</div>
+            <div class="item-name-ru">Медальоны из говядины с фасолью и спаржей</div>
+          </div>
+          <div class="item-price">8 600 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Бұзау ұрты, картоп пюресі</div>
+            <div class="item-name-ru">Телячьи щечки в вине, картофельное пюре</div>
+          </div>
+          <div class="item-price">8 100 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Цацики соусымен қой етінен тефтелдер</div>
+            <div class="item-name-ru">Тефтели из баранины с соусом Цацыки</div>
+          </div>
+          <div class="item-price">8 500 ₸</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Основные блюда: море -->
+    <section class="section-card">
+      <div class="section-title">Море · Теңіз</div>
+      <div class="section-subtitle">Рыба и морепродукты</div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Гүлді капустамен лосось стейкі</div>
+            <div class="item-name-ru">Стейк из лосося с цветной капустой</div>
+          </div>
+          <div class="item-price">9 800 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Птитиммен судак филесі</div>
+            <div class="item-name-ru">Филе судака с птитимом</div>
+          </div>
+          <div class="item-price">6 700 ₸</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Гриль -->
+    <section class="section-card">
+      <div class="section-title">Гриль</div>
+      <div class="section-subtitle">Grill</div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Стриплойн (100 г)</div>
+            <div class="item-name-ru">Стриплойн</div>
+          </div>
+          <div class="item-price">5 000 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Рибай (100 г)</div>
+            <div class="item-name-ru">Рибай</div>
+          </div>
+          <div class="item-price">9 000 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Филе-миньон (100 г)</div>
+            <div class="item-name-ru">Филе-миньон</div>
+          </div>
+          <div class="item-price">9 500 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Маринадталған пиязбен сиыр етінен люля</div>
+            <div class="item-name-ru">Люля из говядины с маринованным луком</div>
+          </div>
+          <div class="item-price">7 800 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Брискет, коул слоу, қияршалар, халапеньо</div>
+            <div class="item-name-ru">Брискет, коул слоу, огурчики, халапеньо</div>
+          </div>
+          <div class="item-price">12 600 ₸</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Гарниры -->
+    <section class="section-card">
+      <div class="section-title">Гарнирлер · Гарниры</div>
+      <div class="section-subtitle">Sides</div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Фри картопы</div>
+            <div class="item-name-ru">Картофель фри</div>
+          </div>
+          <div class="item-price">2 300 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Пармезанмен шпинат</div>
+            <div class="item-name-ru">Шпинат с пармезаном</div>
+          </div>
+          <div class="item-price">2 150 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Грильде көкөніс</div>
+            <div class="item-name-ru">Овощи гриль</div>
+          </div>
+          <div class="item-price">3 400 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Чеддер ірімшігімен брокколи және гүлді капуста</div>
+            <div class="item-name-ru">Цветная капуста с брокколи с сыром чеддер</div>
+          </div>
+          <div class="item-price">3 000 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Барбекю соусымен гриль жүгері</div>
+            <div class="item-name-ru">Grilled corn with barbecue sauce</div>
+          </div>
+          <div class="item-price">3 000 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Пюре, бекон, трюфель майы</div>
+            <div class="item-name-ru">Пюре, бекон, трюфельное масло</div>
+          </div>
+          <div class="item-price">3 050 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Нан себеті</div>
+            <div class="item-name-ru">Хлебная корзина</div>
+          </div>
+          <div class="item-price">2 000 ₸</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Десерты -->
+    <section class="section-card">
+      <div class="section-title">Десерттер · Десерты</div>
+      <div class="section-subtitle">Desserts</div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Баск чизкейкі, жидектер</div>
+            <div class="item-name-ru">Баскский чизкейк, ягоды</div>
+          </div>
+          <div class="item-price">3 950 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Чиа дәндерімен кокос панакоттасы</div>
+            <div class="item-name-ru">Кокосовая панакота с чиа</div>
+          </div>
+          <div class="item-price">3 800 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Ванильді балмұздақпен алма тартатан</div>
+            <div class="item-name-ru">Тарт-татен из яблок с ванильным мороженым</div>
+          </div>
+          <div class="item-price">3 900 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Сорбеттер</div>
+            <div class="item-name-ru">Сорбеты</div>
+          </div>
+          <div class="item-price">3 450 ₸</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <div>
+            <div class="item-name-kk">Балмұздақ 100 г: пісте, шоколад, кілегейлі</div>
+            <div class="item-name-ru">Мороженое 100 г: фисташковое, шоколадное, сливочное</div>
+          </div>
+          <div class="item-price">2 000 ₸</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Блюда на компанию -->
+  <div class="company-block">
+    <h3>Тағамдар компанияға · Блюда на компанию</h3>
+    <h4>10 адамнан бастап · от 10 человек (предзаказ)</h4>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Әндіжан палауы (5 кг), Аччик-чучук салатымен</div>
+          <div class="item-name-ru">Андижанский плов (5 кг) с салатом Аччик-чучук</div>
+        </div>
+        <div class="item-price">62 000 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Бесбармақ (5 кг)</div>
+          <div class="item-name-ru">Бешбармак (5 кг)</div>
+        </div>
+        <div class="item-price">78 000 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Қозының бұқтырылған саны (5 кг)</div>
+          <div class="item-name-ru">Томленая нога ягненка (5 кг)</div>
+        </div>
+        <div class="item-price">77 000 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Сірне (5 кг)</div>
+          <div class="item-name-ru">Сырне (5 кг)</div>
+        </div>
+        <div class="item-price">62 000 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Кәуаптар ассортиі / гриль көкөністері</div>
+          <div class="item-name-ru">Ассорти шашлыков / овощи гриль (баранина, цыпленок, тендерлойн)</div>
+        </div>
+        <div class="item-price">51 000 ₸</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dark kitchen -->
+  <div class="dark-kitchen-block">
+    <h3>Dark Kitchen мәзірі · Меню Dark Kitchen</h3>
+    <h4>Өзімен алып кету · С собой</h4>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Саңырауқұлақ пен пияз қосылған швейцариялық бургер</div>
+          <div class="item-name-ru">Швейцарский бургер с грибами и луком</div>
+        </div>
+        <div class="item-price">4 200 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Жұмыртқа қосылған фермерлік бургер</div>
+          <div class="item-name-ru">Фермерский бургер с яйцом</div>
+        </div>
+        <div class="item-price">4 500 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Блю чиз бен моцарелла ірімшігі қосылған бургер</div>
+          <div class="item-name-ru">Бургер блю чиз с сыром моцарелла</div>
+        </div>
+        <div class="item-price">4 600 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Балғын көкөністер қосылған фирмалық бургер</div>
+          <div class="item-name-ru">Фирменный бургер со свежими овощами</div>
+        </div>
+        <div class="item-price">4 800 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Тауық еті мен пико-де-гайо соусы қосылған буррито</div>
+          <div class="item-name-ru">Буррито с курицей и соусом пико де гайо</div>
+        </div>
+        <div class="item-price">4 400 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Терияки тауық еті қосылған твистер</div>
+          <div class="item-name-ru">Твистер с курицей терияки</div>
+        </div>
+        <div class="item-price">4 100 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Фри картобы</div>
+          <div class="item-name-ru">Картофель фри</div>
+        </div>
+        <div class="item-price">2 300 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Ауылша картоп</div>
+          <div class="item-name-ru">Картофель по-деревенски</div>
+        </div>
+        <div class="item-price">2 150 ₸</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-top">
+        <div>
+          <div class="item-name-kk">Наггетстер</div>
+          <div class="item-name-ru">Наггетсы</div>
+        </div>
+        <div class="item-price">2 500 ₸</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="alert">
+    Егер белгілі бір өнімдерге аллергия болса, даяшыға хабарлаңыз. /
+    При наличии аллергии на продукты, пожалуйста, сообщите официанту.
+  </div>
+
+</div>
+</body>
+</html>
